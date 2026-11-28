@@ -1,5 +1,6 @@
 name: critest containerd
 on:
+  workflow_dispatch:
   push:
     tags:
       - "*"
